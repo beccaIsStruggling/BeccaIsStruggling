@@ -2,6 +2,7 @@
 
 <img src="assets/header.svg" width="100%">
 
+<br>  <br>
 <img src="assets/terminal.svg" width="600" alt="About me">
 
 <p>
