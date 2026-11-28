@@ -1,33 +1,15 @@
-
-<div align="center">
-
 <div align="center">
 
 <img src="assets/header.svg" width="100%">
 
-</div>
+<img src="assets/terminal.svg" width="600" alt="About me">
 
 <p>
   <img src="assets/pixel-room.gif" width="650"
        alt="Cosy pixel art bedroom">
 </p>
 
-
 ─────── ⋆⋅☆⋅⋆ ───────
-
-</div>
-
-```bash
-$ whoami
-
-├── role: Network Engineer Apprentice
-├── learning: CCNA
-├── interests: Cloud & Security
-├── language: Python
-└── status: Sleeping
-```
-
-<div align="center">
 
 ## ✧ Technology Stack
 
@@ -48,6 +30,5 @@ $ whoami
 | ✧ Private Cloud Lab | Planned |
 
 ─────── ⋆⋅☆⋅⋆ ───────
-
 
 </div>
