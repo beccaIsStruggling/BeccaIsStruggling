@@ -24,7 +24,7 @@ $ whoami
 ├── learning: CCNA
 ├── interests: Cloud & Security
 ├── language: Python
-└── status: Probably debugging_
+└── status: Sleeping
 ```
 
 <div align="center">
