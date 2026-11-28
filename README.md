@@ -1,7 +1,11 @@
 
 <div align="center">
 
-# ⋆｡°✩ becca@localhost ✩°｡⋆
+<div align="center">
+
+<img src="assets/header.svg" width="100%">
+
+</div>
 
 <p>
   <img src="assets/pixel-room.gif" width="650"
