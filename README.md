@@ -12,7 +12,6 @@
        alt="Cosy pixel art bedroom">
 </p>
 
-*building networks beneath the stars*
 
 ─────── ⋆⋅☆⋅⋆ ───────
 
@@ -50,6 +49,5 @@ $ whoami
 
 ─────── ⋆⋅☆⋅⋆ ───────
 
-*goodnight, internet. ☾*
 
 </div>
