@@ -12,7 +12,7 @@
 
     <text x="25" y="70">$ whoami</text>
     <text x="25" y="110">├── role: Network Engineer Apprentice</text>
-    <text x="25" y="140">├── learning: CCNA</text>
+    <text x="25" y="140">├── learning: CCNA, Sever+ , Network+ </text>
     <text x="25" y="170">├── interests: Cloud &amp; Security</text>
     <text x="25" y="200">├── language: Python</text>
     <text x="25" y="230">└── status: Sleeping</text>
